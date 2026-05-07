@@ -9,7 +9,7 @@ class Point:
         self.__x = int(data[0])
         self.__y = int(data[1])
     def print(self):
-        print(f"Tọa độ điểm: ({self.__x}, {self.__y})")
+        print(f"({self.__x}, {self.__y})")
     def move(self, dx, dy):
         self.__x += dx
         self.__y += dy
